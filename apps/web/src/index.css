@@ -1,0 +1,143 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* KeepSpace Brand System */
+    /* Background: Soft Warm Cream #FEF9F6 */
+    --background: 24 67% 98.4%;
+    /* Foreground: Deep Charcoal / Navy #1A1D20 */
+    --foreground: 215 25% 12%;
+    
+    /* Card: Crisp White with Warm Shadow */
+    --card: 0 0% 100%;
+    --card-foreground: 215 25% 12%;
+    
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 25% 12%;
+    
+    /* Primary: Deep Burgundy #780000 */
+    --primary: 0 100% 23.5%;
+    --primary-foreground: 0 0% 100%;
+    
+    /* Secondary / CTA Accent: Crimson Red #C1121F */
+    --secondary: 356 83% 41.4%;
+    --secondary-foreground: 0 0% 100%;
+    
+    /* Muted tones */
+    --muted: 24 30% 94%;
+    --muted-foreground: 215 15% 45%;
+    
+    /* Accent: Sky Blue #669BBC */
+    --accent: 203 39% 57%;
+    --accent-foreground: 201 100% 14.3%;
+    
+    /* Destructive: Crimson Red */
+    --destructive: 356 83% 41.4%;
+    --destructive-foreground: 0 0% 100%;
+    
+    /* Borders and inputs with cream hue */
+    --border: 24 20% 90%;
+    --input: 24 20% 90%;
+    --ring: 0 100% 23.5%;
+    --radius: 1rem;
+  }
+
+  .dark {
+    --background: 201 100% 9%;
+    --foreground: 41 91% 91.4%;
+    --card: 201 100% 12%;
+    --card-foreground: 41 91% 91.4%;
+    --popover: 201 100% 12%;
+    --popover-foreground: 41 91% 91.4%;
+    --primary: 0 85% 35%;
+    --primary-foreground: 41 91% 91.4%;
+    --secondary: 356 83% 41.4%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 201 50% 18%;
+    --muted-foreground: 41 40% 75%;
+    --accent: 203 39% 57%;
+    --accent-foreground: 201 100% 14.3%;
+    --destructive: 356 83% 41.4%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 201 40% 22%;
+    --input: 201 40% 22%;
+    --ring: 203 39% 57%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground antialiased min-h-screen selection:bg-[#780000]/15 selection:text-[#780000];
+    font-feature-settings: 'rlig' 1, 'calt' 1;
+  }
+}
+
+/* ==========================================================================
+   Animated Warehouse Forklift System
+   Continuously patrols Right -> Left -> Right with smooth turnaround
+   ========================================================================== */
+:root {
+  --forklift-width: 105px;
+}
+
+@media (max-width: 768px) {
+  :root {
+    --forklift-width: 90px;
+  }
+}
+
+@media (max-width: 640px) {
+  :root {
+    --forklift-width: 72px;
+  }
+}
+
+@keyframes forklift-patrol {
+  0% {
+    left: calc(100% - var(--forklift-width, 105px) - 12px);
+    transform: scaleX(-1);
+  }
+  45% {
+    left: 12px;
+    transform: scaleX(-1);
+  }
+  47.5% {
+    left: 12px;
+    transform: scaleX(0);
+  }
+  50% {
+    left: 12px;
+    transform: scaleX(1);
+  }
+  95% {
+    left: calc(100% - var(--forklift-width, 105px) - 12px);
+    transform: scaleX(1);
+  }
+  97.5% {
+    left: calc(100% - var(--forklift-width, 105px) - 12px);
+    transform: scaleX(0);
+  }
+  100% {
+    left: calc(100% - var(--forklift-width, 105px) - 12px);
+    transform: scaleX(-1);
+  }
+}
+
+.forklift-animated {
+  animation: forklift-patrol 20s ease-in-out infinite;
+  transform-origin: center center;
+  will-change: left, transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .forklift-animated {
+    animation: none !important;
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+  }
+}
