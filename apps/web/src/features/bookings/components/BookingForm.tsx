@@ -6,10 +6,8 @@ import { formatINR, type BookingQuote } from '@keepspace/shared';
 import {
   Calendar,
   Clock,
-  Box,
   AlertCircle,
   Loader2,
-  CheckCircle2,
   ShieldCheck,
   Info,
   LogIn,

@@ -13,7 +13,6 @@ import {
   AlertCircle,
   Loader2,
   ShieldAlert,
-  Sparkles,
 } from 'lucide-react';
 
 interface AddInventoryItemModalProps {

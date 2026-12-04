@@ -6,14 +6,11 @@ import type {
 } from '@keepspace/shared';
 import { inventoryService } from '../services/inventoryService';
 import {
-  CheckCircle2,
   AlertTriangle,
   X,
-  Upload,
   Trash2,
   Loader2,
   Camera,
-  Info,
 } from 'lucide-react';
 
 interface InspectItemModalProps {

@@ -26,9 +26,6 @@ import {
   Calendar,
   MapPin,
   CheckCircle2,
-  ShieldAlert,
-  Info,
-  Clock,
   LogOut,
 } from 'lucide-react';
 

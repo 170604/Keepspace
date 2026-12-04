@@ -16,7 +16,6 @@ import {
   EyeOff,
   Archive,
   MapPin,
-  Maximize2,
   ShieldCheck,
   AlertTriangle,
 } from 'lucide-react';

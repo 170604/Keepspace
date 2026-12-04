@@ -4,8 +4,6 @@ import {
   Text,
   View,
   ScrollView,
-  TextInput,
-  TouchableOpacity,
   ActivityIndicator,
   Alert,
   Image,

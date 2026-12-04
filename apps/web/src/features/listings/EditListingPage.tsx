@@ -7,14 +7,10 @@ import { ListingImageUploader } from './ListingImageUploader';
 import {
   type StorageType,
   type AccessType,
-  COMMON_SECURITY_FEATURES,
-  COMMON_AMENITIES,
 } from '@keepspace/shared';
 import {
   Box,
-  MapPin,
   IndianRupee,
-  ShieldCheck,
   ArrowLeft,
   AlertCircle,
   Maximize2,

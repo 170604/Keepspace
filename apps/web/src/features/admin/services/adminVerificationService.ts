@@ -208,7 +208,7 @@ export const adminVerificationService = {
   ): Promise<{ success: boolean; error?: string }> {
     try {
       // 1. Try atomic database RPC
-      const { data, error: rpcError } = await (supabase.rpc as any)('admin_verify_host_kyc', {
+      const { error: rpcError } = await (supabase.rpc as any)('admin_verify_host_kyc', {
         p_host_id: hostId,
         p_decision: input.decision,
         p_rejection_reason: input.rejectionReason || null,

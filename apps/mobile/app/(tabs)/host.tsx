@@ -15,7 +15,7 @@ import { Badge } from '../../src/components/Badge';
 
 export default function HostTabScreen() {
   const router = useRouter();
-  const { isAuthenticated, isHost, hostProfile } = useAuth();
+  const { hostProfile } = useAuth();
 
   const kycStatus = hostProfile?.kyc_status || 'not_applied';
 

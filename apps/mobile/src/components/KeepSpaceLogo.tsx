@@ -1,7 +1,7 @@
 import React from 'react';
 import { View, StyleSheet, ViewStyle } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
-import { colors, radius } from '../theme/tokens';
+import { colors } from '../theme/tokens';
 
 interface KeepSpaceLogoProps {
   size?: number;

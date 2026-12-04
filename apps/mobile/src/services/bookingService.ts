@@ -105,7 +105,7 @@ export const bookingService = {
     startDate: string,
     endDate: string,
     allocatedVolumeCuft: number,
-    userId?: string
+    _userId?: string
   ): Promise<{ booking: MobileBooking | null; error: string | null }> {
     const { listing } = await marketplaceService.getListingById(spaceId);
     if (!listing) {

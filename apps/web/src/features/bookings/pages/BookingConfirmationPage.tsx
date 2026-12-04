@@ -5,14 +5,9 @@ import { BookingStatusBadge } from '../components/BookingStatusBadge';
 import { formatINR, type CustomerBookingDetail } from '@keepspace/shared';
 import {
   CheckCircle2,
-  Calendar,
-  Clock,
   Box,
   MapPin,
   ArrowRight,
-  ShieldCheck,
-  ExternalLink,
-  Loader2,
   AlertCircle,
   FileText,
 } from 'lucide-react';

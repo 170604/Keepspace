@@ -1,6 +1,6 @@
 import { describe, it, expect, vi, beforeEach } from 'vitest';
 import { marketplaceService } from './marketplaceService';
-import { DEMO_LISTINGS, DEMO_CATEGORIES } from '@keepspace/shared';
+import { DEMO_LISTINGS } from '@keepspace/shared';
 
 // Mock Supabase to simulate empty or unreachable remote table (development demo mode)
 vi.mock('../lib/supabase', () => {

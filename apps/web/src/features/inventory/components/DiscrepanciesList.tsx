@@ -1,6 +1,6 @@
 import React from 'react';
 import type { InventoryDiscrepancy } from '@keepspace/shared';
-import { AlertTriangle, CheckCircle2, ShieldAlert } from 'lucide-react';
+import { ShieldAlert } from 'lucide-react';
 
 interface DiscrepanciesListProps {
   discrepancies: InventoryDiscrepancy[];

@@ -6,12 +6,9 @@ import { BookingCancelModal } from '../components/BookingCancelModal';
 import {
   formatINR,
   type CustomerBookingDetail,
-  type BookingEventType,
 } from '@keepspace/shared';
 import {
   ArrowLeft,
-  Calendar,
-  Clock,
   Box,
   MapPin,
   ShieldCheck,
@@ -22,7 +19,6 @@ import {
   Mail,
   FileText,
   Lock,
-  CheckCircle2,
   XCircle,
   HelpCircle,
   Share2,

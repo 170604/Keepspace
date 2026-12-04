@@ -106,7 +106,7 @@ export const adminDashboardService = {
 
       // Fetch actor names for human readability
       const actorIds = Array.from(new Set((data || []).map((l) => l.actor_id).filter(Boolean))) as string[];
-      let actorMap: Record<string, { fullName: string; email: string }> = {};
+      const actorMap: Record<string, { fullName: string; email: string }> = {};
 
       if (actorIds.length > 0) {
         const { data: actors } = await supabase

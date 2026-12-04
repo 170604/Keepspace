@@ -5,7 +5,6 @@ import {
   MapPin,
   Camera,
   X,
-  Upload,
   Trash2,
   AlertCircle,
   Loader2,

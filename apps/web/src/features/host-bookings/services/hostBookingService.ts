@@ -695,7 +695,7 @@ export const hostBookingService = {
     try {
       const validated = deleteAvailabilityBlockSchema.parse({ blockId });
 
-      const { data, error: rpcError } = await (supabase.rpc as any)(
+      const { error: rpcError } = await (supabase.rpc as any)(
         'delete_listing_availability_block',
         {
           p_block_id: validated.blockId,

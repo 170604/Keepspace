@@ -57,7 +57,7 @@ export const adminUserService = {
         .map((u: any) => (Array.isArray(u.host_profiles) ? u.host_profiles[0]?.id : u.host_profiles?.id))
         .filter(Boolean);
 
-      let listingCounts: Record<string, number> = {};
+      const listingCounts: Record<string, number> = {};
       if (hostUserIds.length > 0) {
         const { data: listings } = await supabase
           .from('listings')

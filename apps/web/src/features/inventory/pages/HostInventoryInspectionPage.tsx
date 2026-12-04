@@ -28,9 +28,6 @@ import {
   Loader2,
   Calendar,
   User,
-  ShieldCheck,
-  ShieldAlert,
-  Info,
   Clock,
   MapPin,
 } from 'lucide-react';

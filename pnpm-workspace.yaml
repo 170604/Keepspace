@@ -2,8 +2,7 @@ packages:
   - 'apps/*'
   - 'packages/*'
 
-onlyBuiltDependencies:
-  - esbuild
-  - esbuild@0.28.2
+allowBuilds:
+  esbuild: true
 
 verifyDepsBeforeRun: false

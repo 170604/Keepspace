@@ -2,7 +2,6 @@ import React, { useState } from 'react';
 import type { ListingAvailabilityData } from '../services/hostBookingService';
 import {
   Calendar,
-  Layers,
   Clock,
   ShieldAlert,
   Trash2,

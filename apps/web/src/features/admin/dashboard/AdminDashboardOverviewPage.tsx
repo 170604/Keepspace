@@ -5,18 +5,13 @@ import type { AdminDashboardStats, AdminAuditLogEntry } from '@keepspace/shared'
 import { StatCard } from '../components/StatCard';
 import {
   Users,
-  Building2,
   ShieldCheck,
-  Clock,
   Package,
   Layers,
   FileText,
   AlertTriangle,
   RotateCw,
   ArrowRight,
-  ShieldAlert,
-  CheckCircle2,
-  Eye,
   AlertCircle,
 } from 'lucide-react';
 

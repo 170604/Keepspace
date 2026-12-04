@@ -602,7 +602,7 @@ export const bookingService = {
       });
 
       // 1. Try atomic PostgreSQL cancellation RPC
-      const { data, error: rpcError } = await (supabase.rpc as any)(
+      const { error: rpcError } = await (supabase.rpc as any)(
         'cancel_booking_customer',
         {
           p_booking_id: validated.bookingId,

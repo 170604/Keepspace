@@ -12,10 +12,8 @@ import {
   CheckCircle2,
   EyeOff,
   Eye,
-  AlertCircle,
   X,
   Loader2,
-  ArrowUpDown,
 } from 'lucide-react';
 
 export function CategoryManagementPage() {

@@ -4,7 +4,6 @@ import {
   Text,
   View,
   ScrollView,
-  TextInput,
   TouchableOpacity,
   Alert,
 } from 'react-native';
@@ -19,7 +18,6 @@ const STORAGE_TYPES = ['room', 'garage', 'warehouse', 'commercial_unit'];
 
 export default function CreateListingScreen() {
   const router = useRouter();
-  const { isAuthenticated } = useAuth();
 
   const [title, setTitle] = useState('');
   const [storageType, setStorageType] = useState('room');

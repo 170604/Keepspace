@@ -8,10 +8,7 @@ import { useAuth } from '../../../context/AuthContext';
 import { formatINR } from '@keepspace/shared';
 import {
   ArrowLeft,
-  Package,
   MapPin,
-  Maximize2,
-  ShieldCheck,
   AlertTriangle,
   AlertCircle,
   RotateCw,

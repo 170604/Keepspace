@@ -12,7 +12,6 @@ import { useLocalSearchParams, useRouter } from 'expo-router';
 import { Ionicons } from '@expo/vector-icons';
 import { bookingService, type MobileBooking } from '../../../src/services/bookingService';
 import { colors, typography, radius, shadows } from '../../../src/theme/tokens';
-import { Button } from '../../../src/components/Button';
 import { Badge } from '../../../src/components/Badge';
 
 export default function BookingDetailScreen() {

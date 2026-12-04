@@ -7,7 +7,6 @@ import {
 import { BookingForm } from '../bookings';
 import {
   MapPin,
-  ShieldCheck,
   Box,
   Maximize2,
   Clock,
@@ -17,9 +16,6 @@ import {
   Lock,
   Sparkles,
   Info,
-  Calendar,
-  IndianRupee,
-  User,
   AlertCircle,
 } from 'lucide-react';
 

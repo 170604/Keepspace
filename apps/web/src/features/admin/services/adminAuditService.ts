@@ -42,7 +42,7 @@ export const adminAuditService = {
 
       // Fetch actor profiles for human readable names
       const actorIds = Array.from(new Set((data || []).map((l) => l.actor_id).filter(Boolean))) as string[];
-      let actorMap: Record<string, { fullName: string; email: string }> = {};
+      const actorMap: Record<string, { fullName: string; email: string }> = {};
 
       if (actorIds.length > 0) {
         const { data: actors } = await supabase
@@ -88,7 +88,7 @@ export const adminAuditService = {
   ): Promise<{ success: boolean; error?: string }> {
     try {
       // 1. Try atomic database RPC
-      const { data, error: rpcError } = await (supabase.rpc as any)('admin_record_audit_log', {
+      const { error: rpcError } = await (supabase.rpc as any)('admin_record_audit_log', {
         p_action: action,
         p_resource_type: resourceType,
         p_resource_id: resourceId,

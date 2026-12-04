@@ -4,11 +4,8 @@ import {
   Clock,
   XCircle,
   AlertTriangle,
-  FileCheck,
   EyeOff,
   Archive,
-  ShieldCheck,
-  ShieldAlert,
 } from 'lucide-react';
 
 interface StatusBadgeProps {

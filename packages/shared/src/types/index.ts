@@ -60,7 +60,7 @@ export interface AdminAuditLogEntry {
   resourceType: string;
   resourceId: string;
   ipAddress: string | null;
-  metadata: Record<string, any>;
+  metadata: Record<string, unknown>;
   createdAt: string;
 }
 
@@ -91,7 +91,7 @@ export interface BookingEventItem {
   id: string;
   eventType: BookingEventType;
   notes: string | null;
-  metadata: Record<string, any>;
+  metadata: Record<string, unknown>;
   createdAt: string;
 }
 
@@ -274,7 +274,7 @@ export interface HandoverEventItem {
   eventType: HandoverEventType;
   actorId: string;
   notes: string | null;
-  metadata: Record<string, any>;
+  metadata: Record<string, unknown>;
   createdAt: string;
 }
 

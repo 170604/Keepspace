@@ -9,7 +9,6 @@ import {
   Trash2,
   CheckCircle,
   Eye,
-  Camera,
   Info,
 } from 'lucide-react';
 

@@ -5,8 +5,6 @@ import type {
   StorageType,
   ListingStatus,
   UserRoleType,
-  VerificationDocType,
-  VerificationDocStatus,
   BusinessType,
   DisputeCategory,
   DisputeStatus,

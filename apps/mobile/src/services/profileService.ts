@@ -58,8 +58,8 @@ export const profileService = {
 
   async submitHostKYC(
     userId: string,
-    idType: string,
-    idNumber: string
+    _idType: string,
+    _idNumber: string
   ): Promise<{ success: boolean; error: string | null }> {
     try {
       const { error } = await supabase

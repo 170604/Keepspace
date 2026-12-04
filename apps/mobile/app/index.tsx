@@ -13,7 +13,7 @@ import { useRouter } from 'expo-router';
 import { Ionicons } from '@expo/vector-icons';
 import { APP_NAME, APP_TAGLINE } from '@keepspace/shared';
 import { useAuth } from '../src/context/AuthContext';
-import { colors, typography, radius, shadows, spacing } from '../src/theme/tokens';
+import { colors, typography, radius, shadows } from '../src/theme/tokens';
 import { KeepSpaceLogo } from '../src/components/KeepSpaceLogo';
 import { Badge } from '../src/components/Badge';
 import { Button } from '../src/components/Button';

@@ -14,7 +14,6 @@ import {
   Menu,
   X,
   Database,
-  ExternalLink,
   LogOut,
 } from 'lucide-react';
 

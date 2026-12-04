@@ -5,20 +5,16 @@ import { BookingStatusBadge } from '../components/BookingStatusBadge';
 import {
   formatINR,
   type CustomerBookingItem,
-  type BookingStatus,
 } from '@keepspace/shared';
 import {
   Box,
   Calendar,
-  Clock,
   MapPin,
   Search,
   ArrowRight,
   AlertCircle,
   FileQuestion,
   RefreshCw,
-  PlusCircle,
-  ArrowUpRight,
 } from 'lucide-react';
 
 type TabFilter = 'all' | 'pending' | 'confirmed' | 'completed' | 'cancelled';

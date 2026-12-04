@@ -7,7 +7,6 @@ import { KycStatusCard } from '../verification/KycStatusCard';
 import {
   Box,
   PlusCircle,
-  ShieldCheck,
   Edit,
   Eye,
   CheckCircle2,

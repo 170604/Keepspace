@@ -4,7 +4,6 @@ import {
   Star,
   Trash2,
   Image as ImageIcon,
-  CheckCircle2,
   AlertCircle,
   Loader2,
 } from 'lucide-react';

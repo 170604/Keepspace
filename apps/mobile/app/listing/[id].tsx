@@ -14,7 +14,6 @@ import { marketplaceService } from '../../src/services/marketplaceService';
 import { DEMO_LISTINGS, type DemoListingItem } from '@keepspace/shared';
 import { colors, typography, radius, shadows } from '../../src/theme/tokens';
 import { Button } from '../../src/components/Button';
-import { Badge } from '../../src/components/Badge';
 
 export default function ListingDetailScreen() {
   const router = useRouter();

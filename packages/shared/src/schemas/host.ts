@@ -2,7 +2,7 @@ import { z } from 'zod';
 import { BUSINESS_TYPES, VERIFICATION_DOC_TYPES } from '../constants';
 
 // Regex patterns for Indian identity & taxation
-export const INDIAN_PHONE_REGEX = /^(\+91[\-\s]?)?[6-9]\d{9}$/;
+export const INDIAN_PHONE_REGEX = /^(\+91[- \s]?)?[6-9]\d{9}$/;
 export const INDIAN_PAN_REGEX = /^[A-Z]{5}[0-9]{4}[A-Z]{1}$/;
 export const INDIAN_AADHAAR_REGEX = /^\d{12}$/;
 export const INDIAN_GSTIN_REGEX = /^[0-9]{2}[A-Z]{5}[0-9]{4}[A-Z]{1}[1-9A-Z]{1}Z[0-9A-Z]{1}$/;

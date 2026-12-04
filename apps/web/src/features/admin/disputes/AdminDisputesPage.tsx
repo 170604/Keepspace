@@ -7,15 +7,10 @@ import { ConfirmModal } from '../components/ConfirmModal';
 import {
   AlertTriangle,
   RotateCw,
-  Search,
   ExternalLink,
   CheckCircle2,
   Clock,
-  Check,
   X,
-  FileText,
-  User,
-  MessageSquare,
 } from 'lucide-react';
 
 export function AdminDisputesPage() {

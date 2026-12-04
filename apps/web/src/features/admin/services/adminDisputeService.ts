@@ -80,7 +80,7 @@ export const adminDisputeService = {
   ): Promise<{ success: boolean; error?: string }> {
     try {
       // 1. Try atomic database RPC
-      const { data, error: rpcError } = await (supabase.rpc as any)('admin_resolve_dispute', {
+      const { error: rpcError } = await (supabase.rpc as any)('admin_resolve_dispute', {
         p_dispute_id: disputeId,
         p_status: input.status,
         p_resolution_notes: input.resolutionNotes.trim(),

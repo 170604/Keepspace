@@ -15,7 +15,6 @@ import {
   Box,
   MapPin,
   IndianRupee,
-  ShieldCheck,
   ArrowRight,
   ArrowLeft,
   AlertCircle,

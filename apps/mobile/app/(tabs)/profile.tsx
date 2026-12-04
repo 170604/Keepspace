@@ -10,13 +10,11 @@ import {
 import { useRouter } from 'expo-router';
 import { Ionicons } from '@expo/vector-icons';
 import { useAuth } from '../../src/context/AuthContext';
-import { APP_NAME } from '@keepspace/shared';
 import { colors, typography, radius, shadows } from '../../src/theme/tokens';
-import { Badge } from '../../src/components/Badge';
 
 export default function ProfileTabScreen() {
   const router = useRouter();
-  const { user, profile, roles, isAuthenticated, isHost, signOut } = useAuth();
+  const { user, profile, roles, isAuthenticated, signOut } = useAuth();
 
   const handleSignOut = () => {
     Alert.alert(

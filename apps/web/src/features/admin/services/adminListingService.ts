@@ -238,7 +238,7 @@ export const adminListingService = {
   ): Promise<{ success: boolean; error?: string }> {
     try {
       // 1. Try atomic database RPC
-      const { data, error: rpcError } = await (supabase.rpc as any)('admin_moderate_listing', {
+      const { error: rpcError } = await (supabase.rpc as any)('admin_moderate_listing', {
         p_listing_id: listingId,
         p_action: input.action,
         p_reason: input.reason || null,

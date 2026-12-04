@@ -16,7 +16,6 @@ import { Ionicons } from '@expo/vector-icons';
 import { marketplaceService, type SpaceFilters } from '../../src/services/marketplaceService';
 import { DEMO_LISTINGS, type DemoListingItem } from '@keepspace/shared';
 import { colors, typography, radius, shadows } from '../../src/theme/tokens';
-import { Badge } from '../../src/components/Badge';
 
 const CITIES = ['All Cities', 'Bengaluru', 'Mumbai', 'Gurugram', 'Delhi NCR', 'Hyderabad', 'Pune', 'Chennai'];
 

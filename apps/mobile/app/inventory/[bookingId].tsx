@@ -4,7 +4,6 @@ import {
   Text,
   View,
   ScrollView,
-  TextInput,
   TouchableOpacity,
   Modal,
   Alert,
@@ -15,7 +14,6 @@ import { Ionicons } from '@expo/vector-icons';
 import {
   inventoryService,
   type MobileManifest,
-  type MobileInventoryItem,
 } from '../../src/services/inventoryService';
 import { colors, typography, radius, shadows } from '../../src/theme/tokens';
 import { Button } from '../../src/components/Button';

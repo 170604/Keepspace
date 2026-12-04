@@ -7,8 +7,6 @@ import { KycStatusCard } from '../verification/KycStatusCard';
 import {
   individualHostOnboardingSchema,
   businessHostOnboardingSchema,
-  type IndividualHostOnboardingInput,
-  type BusinessHostOnboardingInput,
   type VerificationDocType,
 } from '@keepspace/shared';
 import {

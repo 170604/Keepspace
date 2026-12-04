@@ -17,8 +17,6 @@ import {
   Calendar,
   Filter,
   RotateCw,
-  ArrowRight,
-  Layers,
   Building2,
   Check,
 } from 'lucide-react';

@@ -7,7 +7,6 @@ import { ConfirmModal } from '../components/ConfirmModal';
 import { useAuth } from '../../../context/AuthContext';
 import {
   ArrowLeft,
-  ShieldCheck,
   Building2,
   User,
   FileText,
@@ -20,7 +19,6 @@ import {
   Phone,
   Calendar,
   Lock,
-  Download,
   AlertCircle,
 } from 'lucide-react';
 

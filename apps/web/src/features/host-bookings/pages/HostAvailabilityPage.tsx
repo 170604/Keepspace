@@ -10,14 +10,11 @@ import {
 import { HostAvailabilityView } from '../components/HostAvailabilityView';
 import { BlockDatesModal } from '../components/BlockDatesModal';
 import {
-  Calendar,
-  Layers,
   ArrowLeft,
   RotateCw,
   Building2,
   Check,
   ShieldAlert,
-  Inbox,
 } from 'lucide-react';
 
 export function HostAvailabilityPage() {

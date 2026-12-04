@@ -3,16 +3,11 @@ import { adminAuditService } from '../services';
 import type { AdminAuditLogEntry } from '@keepspace/shared';
 import {
   FileText,
-  Search,
   RotateCw,
-  Filter,
-  ShieldAlert,
   Calendar,
   Lock,
   ChevronDown,
   ChevronUp,
-  User,
-  Clock,
 } from 'lucide-react';
 
 export function AuditLogViewerPage() {

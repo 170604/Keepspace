@@ -130,11 +130,19 @@ export const isSupabaseConfigured = (): boolean => {
   }
 };
 
-const { supabaseUrl, supabaseAnonKey } = validateSupabaseConfig();
+let clientConfig: SupabaseConfig;
+try {
+  clientConfig = validateSupabaseConfig();
+} catch {
+  clientConfig = {
+    supabaseUrl: import.meta.env.VITE_SUPABASE_URL || 'https://pjmzbojgakowvvrnrmhz.supabase.co',
+    supabaseAnonKey: import.meta.env.VITE_SUPABASE_ANON_KEY || 'unconfigured-key',
+  };
+}
 
 export const supabase: SupabaseClient<Database> = createClient<Database>(
-  supabaseUrl,
-  supabaseAnonKey,
+  clientConfig.supabaseUrl,
+  clientConfig.supabaseAnonKey,
   {
     auth: {
       persistSession: true,

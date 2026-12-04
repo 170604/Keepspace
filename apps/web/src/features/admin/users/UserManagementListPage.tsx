@@ -10,7 +10,6 @@ import {
   Search,
   RotateCw,
   ShieldCheck,
-  ShieldAlert,
   Building2,
   User,
   Filter,
@@ -18,9 +17,6 @@ import {
   XCircle,
   Eye,
   X,
-  Mail,
-  Phone,
-  Calendar,
   Lock,
 } from 'lucide-react';
 
